@@ -1,4 +1,4 @@
 Welcome to the EliteNPCs wiki!
 
-How to contribute
-Roadmap
+## Pages
+[https://github.com/Elite-dos-Desenvolvedores/EliteNPCs/wiki/How-to-contribute](How to contribute)
